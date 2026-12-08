@@ -1,0 +1,40 @@
+# Environment files (never commit secrets or local .env)
+.env
+.env.*
+!**/.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Expo / React Native
+.expo/
+**/.expo/
+dist/
+**/dist/
+web-build/
+**/web-build/
+expo-env.d.ts
+*.tsbuildinfo
+
+# Native builds & signing keys
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+/ios
+/android
+
+# Supabase local temp
+backend/supabase/.temp/
+backend/supabase/.branches/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*

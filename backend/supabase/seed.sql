@@ -1,0 +1,27 @@
+-- =============================================================================
+-- Seed file for CrewStage Event Staffing Marketplace (Development Reference)
+-- =============================================================================
+-- NOTE: Events reference `public.recruiters(id)` which itself references
+-- `auth.users(id)`. Register a Recruiter and a Worker via the mobile app first
+-- so real `auth.users` rows exist, then optionally inspect or insert sample data.
+--
+-- Example (replace <RECRUITER_UUID> with an existing recruiter's auth user ID):
+--
+-- INSERT INTO public.events (
+--   recruiter_id, event_name, description, event_category, venue_name,
+--   address, city, district, state, event_date, start_time, end_time, status
+-- ) VALUES (
+--   '<RECRUITER_UUID>',
+--   'Grand Wedding Reception',
+--   'Evening wedding reception needing hospitality and stage setup crew.',
+--   'Wedding',
+--   'Raja Muthiah Hall',
+--   '14 Bypass Road, Madurai',
+--   'Madurai',
+--   'Madurai',
+--   'Tamil Nadu',
+--   CURRENT_DATE + INTERVAL '14 days',
+--   '16:00',
+--   '23:00',
+--   'published'
+-- );
